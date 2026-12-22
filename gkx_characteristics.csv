@@ -1,0 +1,95 @@
+column,name,description,category,update_frequency
+mvel1,Size (market value),"Market value of equity (price x shares), in $ thousands, from the previous month",Size,monthly
+beta,Market beta,Sensitivity of the stock's weekly returns to the market over the past 3 years,Risk,monthly
+betasq,Beta squared,Market beta squared (captures nonlinear beta effects),Risk,monthly
+chmom,Change in 6-month momentum,Return over months t-6 to t-1 minus return over months t-12 to t-7,Momentum,monthly
+dolvol,Dollar trading volume,Log of (shares traded x price) two months ago,Liquidity,monthly
+idiovol,Idiosyncratic volatility,"Volatility of weekly returns not explained by the market, past 3 years",Risk,monthly
+indmom,Industry momentum,Average 12-month return of the stock's industry (2-digit SIC),Momentum,monthly
+mom1m,1-month momentum,Stock's return over the most recent month (short-term reversal signal),Momentum,monthly
+mom6m,6-month momentum,Cumulative return over months t-6 to t-2,Momentum,monthly
+mom12m,12-month momentum,Cumulative return over months t-12 to t-2,Momentum,monthly
+mom36m,36-month momentum,Cumulative return over months t-36 to t-13 (long-term reversal),Momentum,monthly
+pricedelay,Price delay,How slowly the stock reacts to market news (share of return explained by lagged market returns),Liquidity,monthly
+turn,Share turnover,Average monthly volume over the last 3 months divided by shares outstanding,Liquidity,monthly
+absacc,Absolute accruals,Absolute value of working-capital accruals,Earnings quality,annual
+acc,Working capital accruals,"Earnings minus operating cash flow, scaled by average total assets",Earnings quality,annual
+age,Firm age,Number of years since the firm first appeared in Compustat,Other,annual
+agr,Asset growth,Annual percent change in total assets,Investment,annual
+bm,Book-to-market,Book value of equity divided by market value of equity,Value,annual
+bm_ia,Industry-adjusted book-to-market,Book-to-market minus its industry average,Value,annual
+cashdebt,Cash flow to debt,Earnings before depreciation divided by average total liabilities,Financial health,annual
+cashpr,Cash productivity,(Market value + long-term debt - total assets) divided by cash,Financial health,annual
+cfp,Cash flow to price,Operating cash flow divided by market value of equity,Value,annual
+cfp_ia,Industry-adjusted cash flow to price,Cash flow to price minus its industry average,Value,annual
+chatoia,Industry-adjusted change in asset turnover,"Change in sales/assets, relative to the industry",Profitability,annual
+chcsho,Change in shares outstanding,Annual percent change in shares outstanding (issuance or buybacks),Investment,annual
+chempia,Industry-adjusted change in employees,Growth in employees minus the industry's growth,Investment,annual
+chinv,Change in inventory,Change in inventory scaled by average total assets,Investment,annual
+chpmia,Industry-adjusted change in profit margin,Change in profit margin relative to the industry,Profitability,annual
+convind,Convertible debt indicator,"1 if the firm has convertible debt outstanding, else 0",Financial health,annual
+currat,Current ratio,Current assets divided by current liabilities,Financial health,annual
+depr,Depreciation rate,"Depreciation expense divided by property, plant and equipment",Other,annual
+divi,Dividend initiation,"1 if the firm started paying dividends this year, else 0",Payout,annual
+divo,Dividend omission,"1 if the firm stopped paying dividends this year, else 0",Payout,annual
+dy,Dividend yield,Dividends divided by market value of equity,Payout,annual
+egr,Equity growth,Annual percent change in book equity,Investment,annual
+ep,Earnings to price,Earnings divided by market value of equity,Value,annual
+gma,Gross profitability,(Revenue - cost of goods sold) divided by last year's total assets,Profitability,annual
+grcapx,Growth in capital expenditures,Percent change in capex over the past two years,Investment,annual
+grltnoa,Growth in long-term net operating assets,Growth in long-term operating assets net of long-term liabilities,Investment,annual
+herf,Industry concentration,Herfindahl index of sales across firms in the industry,Other,annual
+hire,Employee growth,Annual percent change in number of employees,Investment,annual
+invest,Capex and inventory,(Change in gross PP&E + change in inventory) divided by last year's assets,Investment,annual
+lev,Leverage,Total liabilities divided by market value of equity,Financial health,annual
+lgr,Long-term debt growth,Annual percent change in long-term debt,Financial health,annual
+mve_ia,Industry-adjusted size,Market value of equity minus its industry average,Size,annual
+operprof,Operating profitability,(Revenue - COGS - SG&A - interest) divided by last year's book equity,Profitability,annual
+orgcap,Organizational capital,"Accumulated SG&A spending (proxy for know-how and brand), scaled by assets",Intangibles,annual
+pchcapx_ia,Industry-adjusted change in capex,Percent change in capex minus the industry's change,Investment,annual
+pchcurrat,Change in current ratio,Percent change in the current ratio,Financial health,annual
+pchdepr,Change in depreciation,Percent change in depreciation,Other,annual
+pchgm_pchsale,Gross margin change vs sales change,Percent change in gross margin minus percent change in sales,Profitability,annual
+pchquick,Change in quick ratio,Percent change in the quick ratio,Financial health,annual
+pchsale_pchinvt,Sales change vs inventory change,Percent change in sales minus percent change in inventory,Earnings quality,annual
+pchsale_pchrect,Sales change vs receivables change,Percent change in sales minus percent change in receivables,Earnings quality,annual
+pchsale_pchxsga,Sales change vs SG&A change,Percent change in sales minus percent change in SG&A,Earnings quality,annual
+pchsaleinv,Change in sales-to-inventory,Percent change in sales divided by inventory,Earnings quality,annual
+pctacc,Percent accruals,Accruals scaled by the absolute value of net income,Earnings quality,annual
+ps,Piotroski F-score,Score from 0 to 9 summing simple signals of financial strength,Financial health,annual
+quick,Quick ratio,(Current assets - inventory) divided by current liabilities,Financial health,annual
+rd,R&D increase,"1 if R&D spending rose by more than 5%, else 0",Intangibles,annual
+rd_mve,R&D to market value,R&D expense divided by market value of equity,Intangibles,annual
+rd_sale,R&D to sales,R&D expense divided by sales,Intangibles,annual
+realestate,Real estate holdings,Buildings and capital leases divided by gross PP&E,Other,annual
+roic,Return on invested capital,Operating earnings divided by (equity + debt - cash),Profitability,annual
+salecash,Sales to cash,Sales divided by cash holdings,Other,annual
+saleinv,Sales to inventory,Sales divided by inventory,Other,annual
+salerec,Sales to receivables,Sales divided by accounts receivable,Other,annual
+secured,Secured debt,Secured debt divided by total debt,Financial health,annual
+securedind,Secured debt indicator,"1 if the firm has secured debt, else 0",Financial health,annual
+sgr,Sales growth,Annual percent change in sales,Investment,annual
+sin,Sin stock,"1 if the firm is in tobacco, alcohol or gaming, else 0",Other,annual
+sp,Sales to price,Sales divided by market value of equity,Value,annual
+tang,Tangibility,"Liquidation value of assets (cash, receivables, inventory, PP&E) divided by total assets",Financial health,annual
+tb,Tax income to book income,"Taxable income implied by tax expense, divided by reported income",Earnings quality,annual
+aeavol,Abnormal earnings-announcement volume,Trading volume around the earnings announcement relative to normal volume,Earnings news,quarterly
+cash,Cash holdings,Cash and short-term investments divided by total assets,Financial health,quarterly
+chtx,Change in tax expense,"Change in quarterly tax expense vs the same quarter last year, scaled by assets",Profitability,quarterly
+cinvest,Corporate investment,Change in quarterly capex/sales relative to the previous three quarters,Investment,quarterly
+ear,Earnings-announcement return,Stock return over the 3 days around the latest earnings announcement,Earnings news,quarterly
+nincr,Number of earnings increases,Consecutive quarters (up to 8) with earnings above the same quarter last year,Earnings news,quarterly
+roaq,Return on assets,Quarterly earnings divided by last quarter's total assets,Profitability,quarterly
+roavol,Earnings volatility,Standard deviation of quarterly return on assets over 16 quarters,Risk,quarterly
+roeq,Return on equity,Quarterly earnings divided by last quarter's book equity,Profitability,quarterly
+rsup,Revenue surprise,"Change in quarterly sales vs the same quarter last year, scaled by market value",Earnings news,quarterly
+stdacc,Accrual volatility,Standard deviation of quarterly accruals over 16 quarters,Earnings quality,quarterly
+stdcf,Cash flow volatility,Standard deviation of quarterly cash flows over 16 quarters,Risk,quarterly
+ms,Mohanram G-score,"Score summing signals of profitability, stability, R&D, capex and advertising",Financial health,quarterly
+baspread,Bid-ask spread,Average daily (high - low) / midpoint price over the month,Liquidity,monthly
+ill,Illiquidity (Amihud),Average daily absolute return divided by dollar volume: price impact of trading,Liquidity,monthly
+maxret,Maximum daily return,Largest single-day return in the month (lottery-like behavior),Risk,monthly
+retvol,Return volatility,Standard deviation of daily returns in the month,Risk,monthly
+std_dolvol,Volatility of dollar volume,Standard deviation of daily dollar trading volume in the month,Liquidity,monthly
+std_turn,Volatility of turnover,Standard deviation of daily share turnover in the month,Liquidity,monthly
+zerotrade,Zero trading days,Number of days with no trading in the month (adjusted for turnover),Liquidity,monthly

@@ -1,0 +1,8 @@
+# ignore everything except the main code
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/AIPT_project.ipynb
+!/gkx_characteristics.csv
+!/AIPT_presentation.pdf
