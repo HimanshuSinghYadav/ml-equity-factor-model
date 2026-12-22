@@ -1,4 +1,4 @@
-# AIPT replication on US equities
+# Machine Learning Equity Factor Model: Replicating AIPT on US Stocks
 
 An independent replication of **Artificial Intelligence Pricing Theory (AIPT)** from Didisheim, Ke, Kelly and Malamud, *"APT or 'AIPT'? The Surprising Dominance of Large Factor Models"*, using the Gu–Kelly–Xiu (2020) dataset of 94 stock characteristics.
 
